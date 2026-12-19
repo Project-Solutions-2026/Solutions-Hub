@@ -45,6 +45,7 @@ These are made by us, open source under the MIT licence, and marked Project Solu
 | Cipher | Scrambles a message with a password, to paste into any chat or email | `https://github.com/Project-Solutions-2026/Cipher` |
 | Checksum | Checks a download is exactly the file that was published | `https://github.com/Project-Solutions-2026/Checksum` |
 | Authenticator | Two-factor sign-in codes kept on your computer, with encrypted backups | `https://github.com/Project-Solutions-2026/Authenticator` |
+| Passwords | Strong passwords and passphrases, and a strength checker | `https://github.com/Project-Solutions-2026/Passwords` |
 
 ## Download
 
