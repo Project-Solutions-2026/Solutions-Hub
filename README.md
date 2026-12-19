@@ -31,9 +31,20 @@ If you'd rather download them: [promo](media/solutions-hub-promo.mp4?raw=true), 
 
 Anyone can make an app for the hub. Community apps are small web apps (HTML, CSS and JavaScript) kept in a public GitHub repository. To install one, go to Home, Community app, Add from GitHub, and paste the repository's link. The hub shows who made it and what it can do before anything is installed, and updates only when you press Check for update.
 
-Each one runs in a sandbox. It can use the internet, but it can't see Snicker, your hub password or your files. It only gets what you hand it, such as a file you pick. Only install apps from people you trust. Community apps are made and looked after by the people who publish them. Project Solutions doesn't check or approve them.
+Each one runs in a sandbox. It can use the internet, but it can't see Snicker, your hub password or your files. It only gets what you hand it, such as a file you pick. Only install apps from people you trust. Apps from other people are made and looked after by whoever publishes them, and Project Solutions doesn't check or approve them.
 
 Want to make one? See [Making an app for Solutions Hub](MAKING-APPS.md). For a working example to try or copy, install [Notepad](https://github.com/Project-Solutions-2026/Notepad-Demo).
+
+### Apps from Project Solutions
+
+These are made by us, open source under the MIT licence, and marked Project Solutions in the hub. None of them use the internet. Install them the same way, with Add from GitHub and the link below.
+
+| App | What it does | Link to paste |
+|---|---|---|
+| Lockbox | Locks any file with a password before you store or send it | `https://github.com/Project-Solutions-2026/Lockbox` |
+| Cipher | Scrambles a message with a password, to paste into any chat or email | `https://github.com/Project-Solutions-2026/Cipher` |
+| Checksum | Checks a download is exactly the file that was published | `https://github.com/Project-Solutions-2026/Checksum` |
+| Authenticator | Two-factor sign-in codes kept on your computer, with encrypted backups | `https://github.com/Project-Solutions-2026/Authenticator` |
 
 ## Download
 
