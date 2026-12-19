@@ -1,0 +1,26 @@
+{
+    "hub":  [
+                {
+                    "version":  "0.3.2",
+                    "date":  "2026-12-19",
+                    "notes":  "Minor bug fixes.",
+                    "files":  {
+                                  "appimage":  {
+                                                   "url":  "https://github.com/Project-Solutions-2026/Solutions-Hub/releases/download/v0.3.2/Solutions-Hub_0.3.2_amd64.AppImage",
+                                                   "sig":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRN0toVTJ4MDF3T2tZcHBYR2Z1RE5LZk5PbHMyS3d2akNxRXNteERNL1lTQ2NsZ0RqaTAzdEJldVFiLzhiU3c1VlQzeWN1dVVkbmVPelIyS0oyMUVpWTAwMHlnZGl5SXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjU0NTE3CWZpbGU6U29sdXRpb25zLUh1Yl8wLjMuMl9hbWQ2NC5BcHBJbWFnZQpleE5jaFNURDZoZHM0VkVta2h1MWdXUnVzcjBoQm1NQXJuRHpmTGZmTWtuWXJqbkRDSHNwekJkUlBuUkpnYWo4NmdoeGNVRUdQUHpDRm1FOUk2c0RBdz09Cg==",
+                                                   "size":  84826616
+                                               },
+                                  "deb":  {
+                                              "url":  "https://github.com/Project-Solutions-2026/Solutions-Hub/releases/download/v0.3.2/Solutions-Hub_0.3.2_amd64.deb",
+                                              "sig":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRN0toVTJ4MDF3T21xbW1acHJXVjgzMGQ5bmtYZGJGZllRUWhwOEZMbGJpNFJFbzV5RVl1UHNiZUJRUklLVks4b1ZDN212RkNsSTcvU3JpWEU4N2R1RGdsSWppOFEvYlE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjU0NTE5CWZpbGU6U29sdXRpb25zLUh1Yl8wLjMuMl9hbWQ2NC5kZWIKUDUwRm4xWjJZeVRmZHZjaWJrWS9aM2FwN0U1OHJ5WEFKdndyemJWckFCNHh3UWIwa1NZeDhUUy9vU3J2M1RPUUM1UHppTEZhWnBKZ090TG9IOHRqQXc9PQo=",
+                                              "size":  6329382
+                                          },
+                                  "windows":  {
+                                                  "url":  "https://github.com/Project-Solutions-2026/Solutions-Hub/releases/download/v0.3.2/Solutions-Hub_0.3.2_x64-setup.exe",
+                                                  "sig":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRN0toVTJ4MDF3T2ttYTVQamYvZ3Z1NDhMcGlnWFVlVzBGTThxcmViaDIxMUFtdjNUWEJQUmloWlkzWnlEYkdJTklpZElJZWVCZklQS3V0L2lwc3p2V21zT1RYaWkyN0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjU0NTI2CWZpbGU6U29sdXRpb25zLUh1Yl8wLjMuMl94NjQtc2V0dXAuZXhlCllmWmRrNHc4UE1TV1h3SmhQMVpQOXk4MXpIZHZCTVJiK3d5cHdqdHlSRmF3SnZkWDQzWXk3aVFQTXY5QXNueEhEMWVBOW5lN0FIejE5eDYyak5Ed0NBPT0K",
+                                                  "size":  5528292
+                                              }
+                              }
+                }
+            ]
+}
