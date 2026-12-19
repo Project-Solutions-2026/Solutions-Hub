@@ -46,6 +46,7 @@ These are made by us, open source under the MIT licence, and marked Project Solu
 | Checksum | Checks a download is exactly the file that was published | `https://github.com/Project-Solutions-2026/Checksum` |
 | Authenticator | Two-factor sign-in codes kept on your computer, with encrypted backups | `https://github.com/Project-Solutions-2026/Authenticator` |
 | Passwords | Strong passwords and passphrases, and a strength checker | `https://github.com/Project-Solutions-2026/Passwords` |
+| QR | Makes QR codes for links, Wi-Fi and contacts, and reads the one in any picture | `https://github.com/Project-Solutions-2026/QR` |
 
 ## Download
 
