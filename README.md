@@ -91,6 +91,8 @@ Use [Discussions](../../discussions). Never post join codes, server keys, transf
 
 ## Version history
 
+**A note on this repository:** this repository was started fresh in December 2026 to clean up its history. Older releases are no longer available here, and the newest version includes everything listed below.
+
 ### 0.3.2 (beta)
 
 - Minor bug fixes.
