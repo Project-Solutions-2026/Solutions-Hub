@@ -1,6 +1,28 @@
 {
     "hub":  [
                 {
+                    "version":  "0.3.3",
+                    "date":  "2026-12-20",
+                    "notes":  "Black box is now the default when hiding parts of a photo.",
+                    "files":  {
+                                  "appimage":  {
+                                                   "url":  "https://github.com/Project-Solutions-2026/Solutions-Hub/releases/download/v0.3.3/Solutions-Hub_0.3.3_amd64.AppImage",
+                                                   "sig":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRN0toVTJ4MDF3T29nbEtoc3ovNzh2aTFhb2xMQUhKQitONFVBNXl1U1cxeHNqbzFBSXdoU1I3MGVWdSt3UTlmNzhteHJ0UVBIbzZ1cGR5ais1cVRyM2tsZE4xTmFvY0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzI4ODIxCWZpbGU6U29sdXRpb25zLUh1Yl8wLjMuM19hbWQ2NC5BcHBJbWFnZQpNaHJEQ1VYWkFUQVZvYlpsSkxxRmZreTJMQmx5SnhmSE5KUHNWRkwwbWphYVk5c1hpVk1LU2oxcTYzeFZMV2d5WHV3ckRLM2ZCTTRrdldjR05sVzhBZz09Cg==",
+                                                   "size":  84826616
+                                               },
+                                  "deb":  {
+                                              "url":  "https://github.com/Project-Solutions-2026/Solutions-Hub/releases/download/v0.3.3/Solutions-Hub_0.3.3_amd64.deb",
+                                              "sig":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRN0toVTJ4MDF3T3N6aGs2VkpqYk9RQUFtWnpxdWltUmNjOUxYS0drWnpSajNwdmRMd2srbUNQYkdmUXlmQThVOWdWUkdUaHlVREZrSU92NEluU0V2YWdtMnc3RUhKbndjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzI4ODI0CWZpbGU6U29sdXRpb25zLUh1Yl8wLjMuM19hbWQ2NC5kZWIKQzJ0Wk9VdjE3VnN2Mk4zcUlOdHNoYVg4Y05mS3gvVVMvbEQ4UlFTRWh4eVcweGVyN0pPT0o1MG9aaTR6YW4rZnBYbnc2eTBxYUNiMHh0M00vcWZWQVE9PQo=",
+                                              "size":  6329874
+                                          },
+                                  "windows":  {
+                                                  "url":  "https://github.com/Project-Solutions-2026/Solutions-Hub/releases/download/v0.3.3/Solutions-Hub_0.3.3_x64-setup.exe",
+                                                  "sig":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRN0toVTJ4MDF3T2haVWpMeS9yM1ZMTUs5N2JVTE5yUmIzMTYySGdoMk11bjdVV3k3NjRRSGNHcEI1aDlLTUo1V3h1Tm1DWGJkVTRmWDJPYlloMGJWYWNxc1V6L2xiaFFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzI4ODI2CWZpbGU6U29sdXRpb25zLUh1Yl8wLjMuM194NjQtc2V0dXAuZXhlCk1HMDYzaVAycnd5elRmQXhyZnFyN25iYVNUN2VaNXZFWUxVZkxQSDRFdnZxRS9KbmFzYlZieTVZZGpEYUt6WmdVdWpaSmttaEd0TEpRRlNsdk53dUNBPT0K",
+                                                  "size":  5525469
+                                              }
+                              }
+                },
+                {
                     "version":  "0.3.2",
                     "date":  "2026-12-19",
                     "notes":  "Minor bug fixes.",
