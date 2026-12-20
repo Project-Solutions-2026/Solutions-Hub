@@ -47,6 +47,7 @@ These are made by us, open source under the MIT licence, and marked Project Solu
 | Authenticator | Two-factor sign-in codes kept on your computer, with encrypted backups | `https://github.com/Project-Solutions-2026/Authenticator` |
 | Passwords | Strong passwords and passphrases, and a strength checker | `https://github.com/Project-Solutions-2026/Passwords` |
 | QR | Makes QR codes for links, Wi-Fi and contacts, and reads the one in any picture | `https://github.com/Project-Solutions-2026/QR` |
+| Splitter | Splits a recovery phrase or secret into parts, so any few of them rebuild it | `https://github.com/Project-Solutions-2026/Splitter` |
 
 ## Download
 
