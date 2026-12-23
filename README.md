@@ -17,13 +17,13 @@ Nothing is added until you choose it. Each app has its own tile on Home with an 
 
 ## Videos
 
-Promo (56 s):
+Promo (58 s):
 
-https://github.com/user-attachments/assets/f13c8f92-5a7f-489b-83b1-1cbd73506e76
+https://github.com/user-attachments/assets/80b633d8-9043-451a-a84d-d1262d6af5e1
 
-How to use it (1 min 43 s). It covers installing, the hub password, adding apps, joining a Snicker server and chatting, linking your phone, Scrubber and adding a community app:
+How to use it (1 min 49 s). It covers installing, the hub password, adding apps, joining a Snicker server and chatting, linking your phone, Scrubber, and adding apps from GitHub, such as the seven free tools from Project Solutions:
 
-https://github.com/user-attachments/assets/2992b45b-8060-4119-8e06-c834461930db
+https://github.com/user-attachments/assets/fb95f5c1-9311-482c-8fc6-6755ae935b0a
 
 If you'd rather download them: [promo](media/solutions-hub-promo.mp4?raw=true), [how-to](media/solutions-hub-how-to.mp4?raw=true).
 
